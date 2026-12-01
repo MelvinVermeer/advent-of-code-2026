@@ -53,7 +53,10 @@ async function loadPuzzleData() {
     );
 
     if (response.ok) {
-      fs.writeFileSync(`src/data/${newNumber}`, await response.text());
+      fs.writeFileSync(
+        `src/data/${newNumber}`,
+        (await response.text()).trimEnd(),
+      );
     } else {
       console.log(response.status, response.statusText);
     }
