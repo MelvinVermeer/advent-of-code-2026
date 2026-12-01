@@ -7,21 +7,21 @@ const sample = ``.split("\n");
 describe("00 - Template", () => {
   describe("Part 1", () => {
     it("Sample", () => {
-      expect(part1(sample)).toEqual(sample);
+      expect(part1(sample)).toEqual(0);
     });
 
     it("Answer", () => {
-      expect(part1(data)).toEqual(data);
+      expect(part1(data)).toEqual(0);
     });
   });
 
   describe("Part 2", () => {
     it("Sample", () => {
-      expect(part2(sample)).toEqual(sample);
+      expect(part2(sample)).toEqual(0);
     });
 
     it("Answer", () => {
-      expect(part2(data)).toEqual(data);
+      expect(part2(data)).toEqual(0);
     });
   });
 });
